@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2563eb"><title>LaundryKu — Laundry Management</title>
+<link rel="preconnect" href="https://api.fontshare.com"><link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,600,700,800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script><link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home"><span class="brand-icon"><i data-lucide="washing-machine"></i></span><span>LaundryKu<small>LAUNDRY MANAGEMENT</small></span></a>
+    <div class="side-scroll">
+      <div class="side-label">AREA PELANGGAN</div>
+      <nav class="side-nav" id="publicNavigation">
+        <a href="#home" data-page="home"><i data-lucide="house"></i><span>Beranda</span></a>
+        <a href="#order" data-page="order"><i data-lucide="plus-circle"></i><span>Buat Pesanan</span></a>
+        <a href="#track" data-page="track"><i data-lucide="package-search"></i><span>Lacak Pesanan</span></a>
+        <a href="#puzzle" data-page="puzzle"><i data-lucide="puzzle"></i><span>Puzzle Diskon</span></a>
+        <a href="#user-login" data-page="user-login" class="user-guest"><i data-lucide="user-round"></i><span>Login Pelanggan</span></a>
+        <a href="#login" data-page="login" class="admin-guest"><i data-lucide="shield-check"></i><span>Login Administrator</span></a>
+        <a href="#account" data-page="account" class="user-only"><i data-lucide="contact-round"></i><span>Profil Saya</span></a>
+      </nav>
+      <div class="admin-navigation hidden" id="adminNavigation">
+        <div class="side-label side-label-spaced">ADMINISTRATOR</div>
+        <nav class="side-nav">
+          <a href="#dashboard" data-page="dashboard"><i data-lucide="layout-dashboard"></i><span>Dashboard</span><em>01</em></a>
+        </nav>
+        <div class="side-label side-label-spaced">OPERASIONAL</div>
+        <nav class="side-nav">
+          <a href="#orders" data-page="orders"><i data-lucide="clipboard-list"></i><span>Semua Pesanan</span></a>
+          <a href="#services" data-page="services"><i data-lucide="shirt"></i><span>Layanan & Harga</span></a>
+          <a href="#customers" data-page="customers"><i data-lucide="users"></i><span>Data Pelanggan</span></a>
+        </nav>
+        <div class="side-label side-label-spaced">KEUANGAN & REWARD</div>
+        <nav class="side-nav">
+          <a href="#payments" data-page="payments"><i data-lucide="wallet"></i><span>Pembayaran</span></a>
+          <a href="#vouchers" data-page="vouchers"><i data-lucide="ticket-percent"></i><span>Voucher Diskon</span></a>
+          <a href="#reports" data-page="reports"><i data-lucide="chart-no-axes-combined"></i><span>Laporan</span></a>
+        </nav>
+        <div class="side-label side-label-spaced">PREFERENSI</div>
+        <nav class="side-nav">
+          <a href="#settings" data-page="settings"><i data-lucide="settings"></i><span>Pengaturan</span></a>
+        </nav>
+      </div>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="sidebar-account" id="sidebarAccount"><span class="account-avatar" id="sideAvatar">G</span><span class="account-meta"><b id="sideName">Pengunjung</b><small id="sideRole">Mode tamu</small></span><button class="account-more" id="accountAction" title="Login atau logout"><i data-lucide="log-in"></i></button></div>
+      <div class="storage-note"><i data-lucide="database"></i><span><b>Penyimpanan lokal</b><small>Data tersimpan di browser ini</small></span><span class="storage-dot"></span></div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="icon-btn mobile-menu" id="menuToggle"><i data-lucide="menu"></i></button><div><div class="top-eyebrow">LAUNDRY MANAGEMENT SYSTEM</div><strong id="pageHeading">Beranda</strong></div><div class="top-actions"><span class="live-pill"><span></span> Local mode</span><button class="avatar" id="userAvatar">A</button></div></header>
+    <section class="content" id="app"></section>
+    <footer>© <span id="year"></span> LaundryKu <span>•</span> Bersih, praktis, terpercaya.</footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<dialog id="modal" class="modal"><div class="modal-head"><h3 id="modalTitle">Detail</h3><button class="icon-btn" id="modalClose"><i data-lucide="x"></i></button></div><div id="modalBody"></div></dialog>
+<script src="assets/app.js"></script>
+</body></html>
